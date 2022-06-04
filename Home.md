@@ -1,1 +1,1 @@
-# Documentation is available at [https://bunkerized-nginx.readthedocs.io](https://bunkerized-nginx.readthedocs.io).
+# Documentation is available at [docs.bunkerweb.io](https://docs.bunkerweb.io).
